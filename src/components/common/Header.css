@@ -1,0 +1,131 @@
+/* Header Styles */
+.header {
+  position: relative;
+  z-index: 999;
+}
+
+.header-top {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  padding: 0px 0;
+  font-size: 0.9rem;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-info {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-item a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.info-item a:hover {
+  opacity: 0.8;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.header-promo {
+  background: #ff6b6b;
+  color: white;
+  padding: 0px 0;
+  position: relative;
+}
+
+.promo-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  animation: slideInDown 0.5s ease-out;
+}
+
+.promo-text {
+  font-weight: 600;
+  text-align: center;
+}
+
+.promo-close {
+  position: absolute;
+  right: 0;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .header-info {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .promo-text {
+    font-size: 0.9rem;
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info {
+    gap: 0.3rem;
+  }
+
+  .info-item {
+    font-size: 0.8rem;
+  }
+
+  .promo-text {
+    font-size: 0.8rem;
+  }
+}
